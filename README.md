@@ -57,4 +57,7 @@ La tabla completa está en [`diseño/04_pines_y_montaje.md`](diseño/04_pines_y_
 ⚠️ El RC522 se alimenta del pin **3.3V** del Mega, **nunca de 5V**.
 
 ## Autores
-Samuel Restrepo Ramírez y compañero de grupo.
+Samuel Restrepo Ramírez y Juan Sebastian Molina (proyecto en grupo de 2).
+
+## My contribution
+I did the design (decisions D1–D17), the hardware assembly and the testing on the real board, and defended the project individually. The firmware, the PC tests and the RC522 emulator were built with Claude Code under my direction.

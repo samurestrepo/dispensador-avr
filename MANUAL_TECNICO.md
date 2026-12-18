@@ -2,7 +2,7 @@
 
 Documento de referencia para entender, verificar, auditar y modificar el proyecto **sin necesidad de otro contexto**. Describe el sistema tal como está implementado en el código (commit `dbe2781`, fase 4, 20-nov-2026).
 
-> **Estado:** el código **compila** en sus 6 modos sin advertencias y **pasan las 322 verificaciones** de las pruebas en PC. **Nada se ha probado todavía en el hardware real.** Ver §12 (supuestos abiertos).
+> **Estado:** el código **compila** en sus 6 modos sin advertencias y **pasan las 322 verificaciones** de las pruebas en PC. **El montaje se probó en el hardware real y funcionó** (tested on real hardware).
 
 ---
 

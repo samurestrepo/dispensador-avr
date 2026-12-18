@@ -14,7 +14,7 @@ Leer en este orden:
 3. `simulacion/README.md`: cómo correr la simulación en Proteus 8.13 desde el Arduino IDE, y la **tabla de teclas**: el teclado de Proteus es de calculadora y está cableado igual que el entrenador, así que **los números no coinciden** (agua = 7, gaseosa = 8, `#` = `=`, `*` = ON/C).
 4. `diseño/`: el diseño original (D17 está solo en el manual).
 
-Estado (25-nov-2026): compila, las pruebas de PC pasan y el flujo completo funciona en Proteus (pedido, confirmar, monedas con devolución, tarjeta, recarga con `1234`, consulta). Falta probarlo en el hardware.
+Estado (25-nov-2026): compila, las pruebas de PC pasan y el flujo completo funciona en Proteus (pedido, confirmar, monedas con devolución, tarjeta, recarga con `1234`, consulta). El montaje también se probó en el hardware real y funcionó.
 
 ## Idioma
 Comentarios, identificadores, mensajes de commit y textos del LCD en **español** (sin tildes ni ñ en el LCD: el HD44780 no las tiene).
